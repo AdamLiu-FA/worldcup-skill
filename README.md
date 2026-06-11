@@ -19,8 +19,19 @@ git clone https://github.com/AdamLiu-FA/worldcup-skill ~/.claude/skills/世界�
 
 然后 **重启 Claude Code**，说一句「**世界杯**」或输入 `/世界杯观赛指南` 即可触发。
 
-更新到最新版：
+### 更新（手动，二选一）
 
+仓库里的 `data/` 是打包当时的**数据快照**，赛事进行中会过期。想要最新概率/比分，自己跑一下：
+
+**① 抓实时数据、本地重算**（最新，不依赖作者）：
+```bash
+cd ~/.claude/skills/世界杯观赛指南
+python3 scripts/fetch_data.py && python3 scripts/fetch_results.py && \
+python3 scripts/predict.py && python3 scripts/generate_guide.py
+```
+或直接跟 Claude Code 说「**刷新世界杯数据再出指南**」。
+
+**② 拉作者推送的更新**（拿到新代码/新快照）：
 ```bash
 cd ~/.claude/skills/世界杯观赛指南 && git pull
 ```
