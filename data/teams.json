@@ -1,0 +1,434 @@
+{
+  "Mexico": {
+    "name": "Mexico",
+    "zh": "墨西哥",
+    "group": "A",
+    "elo": 1875,
+    "fifa_rank": 15,
+    "fifa_points": 1681.03,
+    "historical_titles": 0
+  },
+  "South Africa": {
+    "name": "South Africa",
+    "zh": "南非",
+    "group": "A",
+    "elo": 1517,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "South Korea": {
+    "name": "South Korea",
+    "zh": "韩国",
+    "group": "A",
+    "elo": 1758,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Czech Republic": {
+    "name": "Czech Republic",
+    "zh": "捷克",
+    "group": "A",
+    "elo": 1740,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Canada": {
+    "name": "Canada",
+    "zh": "加拿大",
+    "group": "B",
+    "elo": 1788,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Bosnia and Herzegovina": {
+    "name": "Bosnia and Herzegovina",
+    "zh": "波黑",
+    "group": "B",
+    "elo": 1595,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Qatar": {
+    "name": "Qatar",
+    "zh": "卡塔尔",
+    "group": "B",
+    "elo": 1421,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Switzerland": {
+    "name": "Switzerland",
+    "zh": "瑞士",
+    "group": "B",
+    "elo": 1891,
+    "fifa_rank": 19,
+    "fifa_points": 1649.4,
+    "historical_titles": 0
+  },
+  "Brazil": {
+    "name": "Brazil",
+    "zh": "巴西",
+    "group": "C",
+    "elo": 1991,
+    "fifa_rank": 6,
+    "fifa_points": 1761.16,
+    "historical_titles": 5
+  },
+  "Morocco": {
+    "name": "Morocco",
+    "zh": "摩洛哥",
+    "group": "C",
+    "elo": 1827,
+    "fifa_rank": 8,
+    "fifa_points": 1755.87,
+    "historical_titles": 0
+  },
+  "Haiti": {
+    "name": "Haiti",
+    "zh": "海地",
+    "group": "C",
+    "elo": 1548,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Scotland": {
+    "name": "Scotland",
+    "zh": "苏格兰",
+    "group": "C",
+    "elo": 1782,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "United States": {
+    "name": "United States",
+    "zh": "美国",
+    "group": "D",
+    "elo": 1726,
+    "fifa_rank": 16,
+    "fifa_points": 1673.13,
+    "historical_titles": 0
+  },
+  "Paraguay": {
+    "name": "Paraguay",
+    "zh": "巴拉圭",
+    "group": "D",
+    "elo": 1834,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Australia": {
+    "name": "Australia",
+    "zh": "澳大利亚",
+    "group": "D",
+    "elo": 1777,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Turkey": {
+    "name": "Turkey",
+    "zh": "土耳其",
+    "group": "D",
+    "elo": 1911,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Germany": {
+    "name": "Germany",
+    "zh": "德国",
+    "group": "E",
+    "elo": 1932,
+    "fifa_rank": 10,
+    "fifa_points": 1730.37,
+    "historical_titles": 4
+  },
+  "Curacao": {
+    "name": "Curacao",
+    "zh": "库拉索",
+    "group": "E",
+    "elo": 1434,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Ivory Coast": {
+    "name": "Ivory Coast",
+    "zh": "科特迪瓦",
+    "group": "E",
+    "elo": 1695,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Ecuador": {
+    "name": "Ecuador",
+    "zh": "厄瓜多尔",
+    "group": "E",
+    "elo": 1938,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Netherlands": {
+    "name": "Netherlands",
+    "zh": "荷兰",
+    "group": "F",
+    "elo": 1948,
+    "fifa_rank": 7,
+    "fifa_points": 1757.87,
+    "historical_titles": 0
+  },
+  "Japan": {
+    "name": "Japan",
+    "zh": "日本",
+    "group": "F",
+    "elo": 1906,
+    "fifa_rank": 18,
+    "fifa_points": 1660.43,
+    "historical_titles": 0
+  },
+  "Sweden": {
+    "name": "Sweden",
+    "zh": "瑞典",
+    "group": "F",
+    "elo": 1712,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Tunisia": {
+    "name": "Tunisia",
+    "zh": "突尼斯",
+    "group": "F",
+    "elo": 1628,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Belgium": {
+    "name": "Belgium",
+    "zh": "比利时",
+    "group": "G",
+    "elo": 1894,
+    "fifa_rank": 9,
+    "fifa_points": 1734.71,
+    "historical_titles": 0
+  },
+  "Egypt": {
+    "name": "Egypt",
+    "zh": "埃及",
+    "group": "G",
+    "elo": 1696,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Iran": {
+    "name": "Iran",
+    "zh": "伊朗",
+    "group": "G",
+    "elo": 1772,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "New Zealand": {
+    "name": "New Zealand",
+    "zh": "新西兰",
+    "group": "G",
+    "elo": 1562,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Spain": {
+    "name": "Spain",
+    "zh": "西班牙",
+    "group": "H",
+    "elo": 2157,
+    "fifa_rank": 2,
+    "fifa_points": 1876.4,
+    "historical_titles": 1
+  },
+  "Cape Verde": {
+    "name": "Cape Verde",
+    "zh": "佛得角",
+    "group": "H",
+    "elo": 1578,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Saudi Arabia": {
+    "name": "Saudi Arabia",
+    "zh": "沙特阿拉伯",
+    "group": "H",
+    "elo": 1576,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Uruguay": {
+    "name": "Uruguay",
+    "zh": "乌拉圭",
+    "group": "H",
+    "elo": 1892,
+    "fifa_rank": 17,
+    "fifa_points": 1673.07,
+    "historical_titles": 2
+  },
+  "France": {
+    "name": "France",
+    "zh": "法国",
+    "group": "I",
+    "elo": 2063,
+    "fifa_rank": 1,
+    "fifa_points": 1877.32,
+    "historical_titles": 2
+  },
+  "Senegal": {
+    "name": "Senegal",
+    "zh": "塞内加尔",
+    "group": "I",
+    "elo": 1860,
+    "fifa_rank": 14,
+    "fifa_points": 1688.99,
+    "historical_titles": 0
+  },
+  "Iraq": {
+    "name": "Iraq",
+    "zh": "伊拉克",
+    "group": "I",
+    "elo": 1618,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Norway": {
+    "name": "Norway",
+    "zh": "挪威",
+    "group": "I",
+    "elo": 1914,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Argentina": {
+    "name": "Argentina",
+    "zh": "阿根廷",
+    "group": "J",
+    "elo": 2114,
+    "fifa_rank": 3,
+    "fifa_points": 1874.81,
+    "historical_titles": 3
+  },
+  "Algeria": {
+    "name": "Algeria",
+    "zh": "阿尔及利亚",
+    "group": "J",
+    "elo": 1760,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Austria": {
+    "name": "Austria",
+    "zh": "奥地利",
+    "group": "J",
+    "elo": 1830,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Jordan": {
+    "name": "Jordan",
+    "zh": "约旦",
+    "group": "J",
+    "elo": 1680,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Portugal": {
+    "name": "Portugal",
+    "zh": "葡萄牙",
+    "group": "K",
+    "elo": 1986,
+    "fifa_rank": 5,
+    "fifa_points": 1763.83,
+    "historical_titles": 0
+  },
+  "DR Congo": {
+    "name": "DR Congo",
+    "zh": "刚果（金）",
+    "group": "K",
+    "elo": 1652,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Uzbekistan": {
+    "name": "Uzbekistan",
+    "zh": "乌兹别克斯坦",
+    "group": "K",
+    "elo": 1714,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Colombia": {
+    "name": "Colombia",
+    "zh": "哥伦比亚",
+    "group": "K",
+    "elo": 1982,
+    "fifa_rank": 13,
+    "fifa_points": 1693.09,
+    "historical_titles": 0
+  },
+  "England": {
+    "name": "England",
+    "zh": "英格兰",
+    "group": "L",
+    "elo": 2021,
+    "fifa_rank": 4,
+    "fifa_points": 1825.97,
+    "historical_titles": 1
+  },
+  "Croatia": {
+    "name": "Croatia",
+    "zh": "克罗地亚",
+    "group": "L",
+    "elo": 1912,
+    "fifa_rank": 11,
+    "fifa_points": 1717.07,
+    "historical_titles": 0
+  },
+  "Ghana": {
+    "name": "Ghana",
+    "zh": "加纳",
+    "group": "L",
+    "elo": 1510,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  },
+  "Panama": {
+    "name": "Panama",
+    "zh": "巴拿马",
+    "group": "L",
+    "elo": 1730,
+    "fifa_rank": null,
+    "fifa_points": null,
+    "historical_titles": 0
+  }
+}

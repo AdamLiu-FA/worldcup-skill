@@ -1,0 +1,606 @@
+{
+  "updated_at": "2026-06-10T16:01:18+08:00",
+  "tournament_started": false,
+  "groups": {
+    "A": [
+      {
+        "team": "Czech Republic",
+        "zh": "捷克",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Mexico",
+        "zh": "墨西哥",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "South Africa",
+        "zh": "南非",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "South Korea",
+        "zh": "韩国",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "B": [
+      {
+        "team": "Bosnia and Herzegovina",
+        "zh": "波黑",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Canada",
+        "zh": "加拿大",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Qatar",
+        "zh": "卡塔尔",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Switzerland",
+        "zh": "瑞士",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "C": [
+      {
+        "team": "Brazil",
+        "zh": "巴西",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Haiti",
+        "zh": "海地",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Morocco",
+        "zh": "摩洛哥",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Scotland",
+        "zh": "苏格兰",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "D": [
+      {
+        "team": "Australia",
+        "zh": "澳大利亚",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Paraguay",
+        "zh": "巴拉圭",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Turkey",
+        "zh": "土耳其",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "United States",
+        "zh": "美国",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "E": [
+      {
+        "team": "Curacao",
+        "zh": "库拉索",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Ecuador",
+        "zh": "厄瓜多尔",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Germany",
+        "zh": "德国",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Ivory Coast",
+        "zh": "科特迪瓦",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "F": [
+      {
+        "team": "Japan",
+        "zh": "日本",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Netherlands",
+        "zh": "荷兰",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Sweden",
+        "zh": "瑞典",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Tunisia",
+        "zh": "突尼斯",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "G": [
+      {
+        "team": "Belgium",
+        "zh": "比利时",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Egypt",
+        "zh": "埃及",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Iran",
+        "zh": "伊朗",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "New Zealand",
+        "zh": "新西兰",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "H": [
+      {
+        "team": "Cape Verde",
+        "zh": "佛得角",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Saudi Arabia",
+        "zh": "沙特阿拉伯",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Spain",
+        "zh": "西班牙",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Uruguay",
+        "zh": "乌拉圭",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "I": [
+      {
+        "team": "France",
+        "zh": "法国",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Iraq",
+        "zh": "伊拉克",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Norway",
+        "zh": "挪威",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Senegal",
+        "zh": "塞内加尔",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "J": [
+      {
+        "team": "Algeria",
+        "zh": "阿尔及利亚",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Argentina",
+        "zh": "阿根廷",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Austria",
+        "zh": "奥地利",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Jordan",
+        "zh": "约旦",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "K": [
+      {
+        "team": "Colombia",
+        "zh": "哥伦比亚",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "DR Congo",
+        "zh": "刚果（金）",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Portugal",
+        "zh": "葡萄牙",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Uzbekistan",
+        "zh": "乌兹别克斯坦",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ],
+    "L": [
+      {
+        "team": "Croatia",
+        "zh": "克罗地亚",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "England",
+        "zh": "英格兰",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Ghana",
+        "zh": "加纳",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      },
+      {
+        "team": "Panama",
+        "zh": "巴拿马",
+        "played": 0,
+        "win": 0,
+        "draw": 0,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
+        "pts": 0
+      }
+    ]
+  }
+}

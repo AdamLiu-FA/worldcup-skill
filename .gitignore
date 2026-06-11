@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行时产物（指南直接出到桌面，不进仓库）
+2026世界杯观赛指南.html

@@ -1,0 +1,650 @@
+{
+  "GA11": {
+    "match_id": "GA11",
+    "stage": "group",
+    "group": "A",
+    "matchday": 1,
+    "home": "Mexico",
+    "away": "South Africa",
+    "date": "2026-06-11"
+  },
+  "GA12": {
+    "match_id": "GA12",
+    "stage": "group",
+    "group": "A",
+    "matchday": 1,
+    "home": "South Korea",
+    "away": "Czech Republic",
+    "date": "2026-06-11"
+  },
+  "GA21": {
+    "match_id": "GA21",
+    "stage": "group",
+    "group": "A",
+    "matchday": 2,
+    "home": "Mexico",
+    "away": "South Korea",
+    "date": "2026-06-17"
+  },
+  "GA22": {
+    "match_id": "GA22",
+    "stage": "group",
+    "group": "A",
+    "matchday": 2,
+    "home": "Czech Republic",
+    "away": "South Africa",
+    "date": "2026-06-17"
+  },
+  "GA31": {
+    "match_id": "GA31",
+    "stage": "group",
+    "group": "A",
+    "matchday": 3,
+    "home": "Czech Republic",
+    "away": "Mexico",
+    "date": "2026-06-23"
+  },
+  "GA32": {
+    "match_id": "GA32",
+    "stage": "group",
+    "group": "A",
+    "matchday": 3,
+    "home": "South Africa",
+    "away": "South Korea",
+    "date": "2026-06-23"
+  },
+  "GB11": {
+    "match_id": "GB11",
+    "stage": "group",
+    "group": "B",
+    "matchday": 1,
+    "home": "Canada",
+    "away": "Bosnia and Herzegovina",
+    "date": "2026-06-11"
+  },
+  "GB12": {
+    "match_id": "GB12",
+    "stage": "group",
+    "group": "B",
+    "matchday": 1,
+    "home": "Qatar",
+    "away": "Switzerland",
+    "date": "2026-06-11"
+  },
+  "GB21": {
+    "match_id": "GB21",
+    "stage": "group",
+    "group": "B",
+    "matchday": 2,
+    "home": "Canada",
+    "away": "Qatar",
+    "date": "2026-06-17"
+  },
+  "GB22": {
+    "match_id": "GB22",
+    "stage": "group",
+    "group": "B",
+    "matchday": 2,
+    "home": "Switzerland",
+    "away": "Bosnia and Herzegovina",
+    "date": "2026-06-17"
+  },
+  "GB31": {
+    "match_id": "GB31",
+    "stage": "group",
+    "group": "B",
+    "matchday": 3,
+    "home": "Switzerland",
+    "away": "Canada",
+    "date": "2026-06-23"
+  },
+  "GB32": {
+    "match_id": "GB32",
+    "stage": "group",
+    "group": "B",
+    "matchday": 3,
+    "home": "Bosnia and Herzegovina",
+    "away": "Qatar",
+    "date": "2026-06-23"
+  },
+  "GC11": {
+    "match_id": "GC11",
+    "stage": "group",
+    "group": "C",
+    "matchday": 1,
+    "home": "Brazil",
+    "away": "Morocco",
+    "date": "2026-06-12"
+  },
+  "GC12": {
+    "match_id": "GC12",
+    "stage": "group",
+    "group": "C",
+    "matchday": 1,
+    "home": "Haiti",
+    "away": "Scotland",
+    "date": "2026-06-12"
+  },
+  "GC21": {
+    "match_id": "GC21",
+    "stage": "group",
+    "group": "C",
+    "matchday": 2,
+    "home": "Brazil",
+    "away": "Haiti",
+    "date": "2026-06-18"
+  },
+  "GC22": {
+    "match_id": "GC22",
+    "stage": "group",
+    "group": "C",
+    "matchday": 2,
+    "home": "Scotland",
+    "away": "Morocco",
+    "date": "2026-06-18"
+  },
+  "GC31": {
+    "match_id": "GC31",
+    "stage": "group",
+    "group": "C",
+    "matchday": 3,
+    "home": "Scotland",
+    "away": "Brazil",
+    "date": "2026-06-24"
+  },
+  "GC32": {
+    "match_id": "GC32",
+    "stage": "group",
+    "group": "C",
+    "matchday": 3,
+    "home": "Morocco",
+    "away": "Haiti",
+    "date": "2026-06-24"
+  },
+  "GD11": {
+    "match_id": "GD11",
+    "stage": "group",
+    "group": "D",
+    "matchday": 1,
+    "home": "United States",
+    "away": "Paraguay",
+    "date": "2026-06-12"
+  },
+  "GD12": {
+    "match_id": "GD12",
+    "stage": "group",
+    "group": "D",
+    "matchday": 1,
+    "home": "Australia",
+    "away": "Turkey",
+    "date": "2026-06-12"
+  },
+  "GD21": {
+    "match_id": "GD21",
+    "stage": "group",
+    "group": "D",
+    "matchday": 2,
+    "home": "United States",
+    "away": "Australia",
+    "date": "2026-06-18"
+  },
+  "GD22": {
+    "match_id": "GD22",
+    "stage": "group",
+    "group": "D",
+    "matchday": 2,
+    "home": "Turkey",
+    "away": "Paraguay",
+    "date": "2026-06-18"
+  },
+  "GD31": {
+    "match_id": "GD31",
+    "stage": "group",
+    "group": "D",
+    "matchday": 3,
+    "home": "Turkey",
+    "away": "United States",
+    "date": "2026-06-24"
+  },
+  "GD32": {
+    "match_id": "GD32",
+    "stage": "group",
+    "group": "D",
+    "matchday": 3,
+    "home": "Paraguay",
+    "away": "Australia",
+    "date": "2026-06-24"
+  },
+  "GE11": {
+    "match_id": "GE11",
+    "stage": "group",
+    "group": "E",
+    "matchday": 1,
+    "home": "Germany",
+    "away": "Curacao",
+    "date": "2026-06-13"
+  },
+  "GE12": {
+    "match_id": "GE12",
+    "stage": "group",
+    "group": "E",
+    "matchday": 1,
+    "home": "Ivory Coast",
+    "away": "Ecuador",
+    "date": "2026-06-13"
+  },
+  "GE21": {
+    "match_id": "GE21",
+    "stage": "group",
+    "group": "E",
+    "matchday": 2,
+    "home": "Germany",
+    "away": "Ivory Coast",
+    "date": "2026-06-19"
+  },
+  "GE22": {
+    "match_id": "GE22",
+    "stage": "group",
+    "group": "E",
+    "matchday": 2,
+    "home": "Ecuador",
+    "away": "Curacao",
+    "date": "2026-06-19"
+  },
+  "GE31": {
+    "match_id": "GE31",
+    "stage": "group",
+    "group": "E",
+    "matchday": 3,
+    "home": "Ecuador",
+    "away": "Germany",
+    "date": "2026-06-25"
+  },
+  "GE32": {
+    "match_id": "GE32",
+    "stage": "group",
+    "group": "E",
+    "matchday": 3,
+    "home": "Curacao",
+    "away": "Ivory Coast",
+    "date": "2026-06-25"
+  },
+  "GF11": {
+    "match_id": "GF11",
+    "stage": "group",
+    "group": "F",
+    "matchday": 1,
+    "home": "Netherlands",
+    "away": "Japan",
+    "date": "2026-06-13"
+  },
+  "GF12": {
+    "match_id": "GF12",
+    "stage": "group",
+    "group": "F",
+    "matchday": 1,
+    "home": "Sweden",
+    "away": "Tunisia",
+    "date": "2026-06-13"
+  },
+  "GF21": {
+    "match_id": "GF21",
+    "stage": "group",
+    "group": "F",
+    "matchday": 2,
+    "home": "Netherlands",
+    "away": "Sweden",
+    "date": "2026-06-19"
+  },
+  "GF22": {
+    "match_id": "GF22",
+    "stage": "group",
+    "group": "F",
+    "matchday": 2,
+    "home": "Tunisia",
+    "away": "Japan",
+    "date": "2026-06-19"
+  },
+  "GF31": {
+    "match_id": "GF31",
+    "stage": "group",
+    "group": "F",
+    "matchday": 3,
+    "home": "Tunisia",
+    "away": "Netherlands",
+    "date": "2026-06-25"
+  },
+  "GF32": {
+    "match_id": "GF32",
+    "stage": "group",
+    "group": "F",
+    "matchday": 3,
+    "home": "Japan",
+    "away": "Sweden",
+    "date": "2026-06-25"
+  },
+  "GG11": {
+    "match_id": "GG11",
+    "stage": "group",
+    "group": "G",
+    "matchday": 1,
+    "home": "Belgium",
+    "away": "Egypt",
+    "date": "2026-06-14"
+  },
+  "GG12": {
+    "match_id": "GG12",
+    "stage": "group",
+    "group": "G",
+    "matchday": 1,
+    "home": "Iran",
+    "away": "New Zealand",
+    "date": "2026-06-14"
+  },
+  "GG21": {
+    "match_id": "GG21",
+    "stage": "group",
+    "group": "G",
+    "matchday": 2,
+    "home": "Belgium",
+    "away": "Iran",
+    "date": "2026-06-20"
+  },
+  "GG22": {
+    "match_id": "GG22",
+    "stage": "group",
+    "group": "G",
+    "matchday": 2,
+    "home": "New Zealand",
+    "away": "Egypt",
+    "date": "2026-06-20"
+  },
+  "GG31": {
+    "match_id": "GG31",
+    "stage": "group",
+    "group": "G",
+    "matchday": 3,
+    "home": "New Zealand",
+    "away": "Belgium",
+    "date": "2026-06-26"
+  },
+  "GG32": {
+    "match_id": "GG32",
+    "stage": "group",
+    "group": "G",
+    "matchday": 3,
+    "home": "Egypt",
+    "away": "Iran",
+    "date": "2026-06-26"
+  },
+  "GH11": {
+    "match_id": "GH11",
+    "stage": "group",
+    "group": "H",
+    "matchday": 1,
+    "home": "Spain",
+    "away": "Cape Verde",
+    "date": "2026-06-14"
+  },
+  "GH12": {
+    "match_id": "GH12",
+    "stage": "group",
+    "group": "H",
+    "matchday": 1,
+    "home": "Saudi Arabia",
+    "away": "Uruguay",
+    "date": "2026-06-14"
+  },
+  "GH21": {
+    "match_id": "GH21",
+    "stage": "group",
+    "group": "H",
+    "matchday": 2,
+    "home": "Spain",
+    "away": "Saudi Arabia",
+    "date": "2026-06-20"
+  },
+  "GH22": {
+    "match_id": "GH22",
+    "stage": "group",
+    "group": "H",
+    "matchday": 2,
+    "home": "Uruguay",
+    "away": "Cape Verde",
+    "date": "2026-06-20"
+  },
+  "GH31": {
+    "match_id": "GH31",
+    "stage": "group",
+    "group": "H",
+    "matchday": 3,
+    "home": "Uruguay",
+    "away": "Spain",
+    "date": "2026-06-26"
+  },
+  "GH32": {
+    "match_id": "GH32",
+    "stage": "group",
+    "group": "H",
+    "matchday": 3,
+    "home": "Cape Verde",
+    "away": "Saudi Arabia",
+    "date": "2026-06-26"
+  },
+  "GI11": {
+    "match_id": "GI11",
+    "stage": "group",
+    "group": "I",
+    "matchday": 1,
+    "home": "France",
+    "away": "Senegal",
+    "date": "2026-06-15"
+  },
+  "GI12": {
+    "match_id": "GI12",
+    "stage": "group",
+    "group": "I",
+    "matchday": 1,
+    "home": "Iraq",
+    "away": "Norway",
+    "date": "2026-06-15"
+  },
+  "GI21": {
+    "match_id": "GI21",
+    "stage": "group",
+    "group": "I",
+    "matchday": 2,
+    "home": "France",
+    "away": "Iraq",
+    "date": "2026-06-21"
+  },
+  "GI22": {
+    "match_id": "GI22",
+    "stage": "group",
+    "group": "I",
+    "matchday": 2,
+    "home": "Norway",
+    "away": "Senegal",
+    "date": "2026-06-21"
+  },
+  "GI31": {
+    "match_id": "GI31",
+    "stage": "group",
+    "group": "I",
+    "matchday": 3,
+    "home": "Norway",
+    "away": "France",
+    "date": "2026-06-27"
+  },
+  "GI32": {
+    "match_id": "GI32",
+    "stage": "group",
+    "group": "I",
+    "matchday": 3,
+    "home": "Senegal",
+    "away": "Iraq",
+    "date": "2026-06-27"
+  },
+  "GJ11": {
+    "match_id": "GJ11",
+    "stage": "group",
+    "group": "J",
+    "matchday": 1,
+    "home": "Argentina",
+    "away": "Algeria",
+    "date": "2026-06-15"
+  },
+  "GJ12": {
+    "match_id": "GJ12",
+    "stage": "group",
+    "group": "J",
+    "matchday": 1,
+    "home": "Austria",
+    "away": "Jordan",
+    "date": "2026-06-15"
+  },
+  "GJ21": {
+    "match_id": "GJ21",
+    "stage": "group",
+    "group": "J",
+    "matchday": 2,
+    "home": "Argentina",
+    "away": "Austria",
+    "date": "2026-06-21"
+  },
+  "GJ22": {
+    "match_id": "GJ22",
+    "stage": "group",
+    "group": "J",
+    "matchday": 2,
+    "home": "Jordan",
+    "away": "Algeria",
+    "date": "2026-06-21"
+  },
+  "GJ31": {
+    "match_id": "GJ31",
+    "stage": "group",
+    "group": "J",
+    "matchday": 3,
+    "home": "Jordan",
+    "away": "Argentina",
+    "date": "2026-06-27"
+  },
+  "GJ32": {
+    "match_id": "GJ32",
+    "stage": "group",
+    "group": "J",
+    "matchday": 3,
+    "home": "Algeria",
+    "away": "Austria",
+    "date": "2026-06-27"
+  },
+  "GK11": {
+    "match_id": "GK11",
+    "stage": "group",
+    "group": "K",
+    "matchday": 1,
+    "home": "Portugal",
+    "away": "DR Congo",
+    "date": "2026-06-16"
+  },
+  "GK12": {
+    "match_id": "GK12",
+    "stage": "group",
+    "group": "K",
+    "matchday": 1,
+    "home": "Uzbekistan",
+    "away": "Colombia",
+    "date": "2026-06-16"
+  },
+  "GK21": {
+    "match_id": "GK21",
+    "stage": "group",
+    "group": "K",
+    "matchday": 2,
+    "home": "Portugal",
+    "away": "Uzbekistan",
+    "date": "2026-06-22"
+  },
+  "GK22": {
+    "match_id": "GK22",
+    "stage": "group",
+    "group": "K",
+    "matchday": 2,
+    "home": "Colombia",
+    "away": "DR Congo",
+    "date": "2026-06-22"
+  },
+  "GK31": {
+    "match_id": "GK31",
+    "stage": "group",
+    "group": "K",
+    "matchday": 3,
+    "home": "Colombia",
+    "away": "Portugal",
+    "date": "2026-06-28"
+  },
+  "GK32": {
+    "match_id": "GK32",
+    "stage": "group",
+    "group": "K",
+    "matchday": 3,
+    "home": "DR Congo",
+    "away": "Uzbekistan",
+    "date": "2026-06-28"
+  },
+  "GL11": {
+    "match_id": "GL11",
+    "stage": "group",
+    "group": "L",
+    "matchday": 1,
+    "home": "England",
+    "away": "Croatia",
+    "date": "2026-06-16"
+  },
+  "GL12": {
+    "match_id": "GL12",
+    "stage": "group",
+    "group": "L",
+    "matchday": 1,
+    "home": "Ghana",
+    "away": "Panama",
+    "date": "2026-06-16"
+  },
+  "GL21": {
+    "match_id": "GL21",
+    "stage": "group",
+    "group": "L",
+    "matchday": 2,
+    "home": "England",
+    "away": "Ghana",
+    "date": "2026-06-22"
+  },
+  "GL22": {
+    "match_id": "GL22",
+    "stage": "group",
+    "group": "L",
+    "matchday": 2,
+    "home": "Panama",
+    "away": "Croatia",
+    "date": "2026-06-22"
+  },
+  "GL31": {
+    "match_id": "GL31",
+    "stage": "group",
+    "group": "L",
+    "matchday": 3,
+    "home": "Panama",
+    "away": "England",
+    "date": "2026-06-28"
+  },
+  "GL32": {
+    "match_id": "GL32",
+    "stage": "group",
+    "group": "L",
+    "matchday": 3,
+    "home": "Croatia",
+    "away": "Ghana",
+    "date": "2026-06-28"
+  }
+}
