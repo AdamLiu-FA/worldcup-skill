@@ -9,15 +9,23 @@
 
 ---
 
-## 安装（一行）
+## 安装（3 步，1 分钟）
 
-在终端、或在 Claude Code 里让它跑这行：
+**第 1 步 · 运行这行**
+在 Claude Code 里说「帮我运行这个命令」，或行首加 `!` 直接发；也可以在「终端」App 里跑：
 
 ```bash
 git clone https://github.com/AdamLiu-FA/worldcup-skill ~/.claude/skills/世界杯观赛指南
 ```
 
-然后 **重启 Claude Code**，说一句「**世界杯**」或输入 `/世界杯观赛指南` 即可触发。
+**第 2 步 · 重启 Claude Code** ⚠️
+新 skill 是启动时扫描加载的，**不重启不会出现**——这步最容易忘。
+
+**第 3 步 · 用它**
+说一句「**世界杯**」或输入 `/世界杯观赛指南` 即可触发。
+
+> 前提：机器要有 **git**（macOS 首次会提示装命令行工具，点同意即可）。出 HTML 指南要 **Python 3**；同步 iPhone 日历要 **macOS + 登录 iCloud**。
+> 装过了想更新：别重复 clone，改用 `cd ~/.claude/skills/世界杯观赛指南 && git pull`。
 
 ### 更新（手动，二选一）
 
